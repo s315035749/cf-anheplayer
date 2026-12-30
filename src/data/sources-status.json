@@ -1,21 +1,21 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T22:15:30.319Z",
-  "nextCheckAt": "2026-12-30T02:19:08.943Z",
+  "generatedAt": "2026-12-30T06:43:22.876Z",
+  "nextCheckAt": "2026-12-30T10:48:37.735Z",
   "intervalHours": 4,
   "runner": "github-actions",
   "checkScope": "all",
-  "durationMs": 218628,
+  "durationMs": 314863,
   "summary": {
     "total": 30,
-    "available": 3,
-    "partial": 23,
-    "unavailable": 3,
+    "available": 1,
+    "partial": 21,
+    "unavailable": 7,
     "networkError": 1,
     "untested": 0,
-    "platformsOk": 89,
+    "platformsOk": 52,
     "platformsTested": 154,
-    "platformsNetworkError": 14
+    "platformsNetworkError": 25
   },
   "sources": [
     {
@@ -42,9 +42,9 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "networkError": false,
-          "ms": 539,
-          "error": "取流检测失败",
+          "networkError": true,
+          "ms": 1329,
+          "error": "取流检测网络失败：ETIMEDOUT",
           "urlHost": null,
           "quality": "128k"
         },
@@ -55,7 +55,7 @@
           "tested": true,
           "ok": true,
           "networkError": false,
-          "ms": 2247,
+          "ms": 4940,
           "error": null,
           "urlHost": null,
           "quality": "128k"
@@ -67,7 +67,7 @@
           "tested": true,
           "ok": true,
           "networkError": false,
-          "ms": 16840,
+          "ms": 4670,
           "error": null,
           "urlHost": null,
           "quality": "128k"
@@ -79,7 +79,7 @@
           "tested": true,
           "ok": true,
           "networkError": false,
-          "ms": 3924,
+          "ms": 4805,
           "error": null,
           "urlHost": null,
           "quality": "128k"
@@ -90,15 +90,9 @@
         "tested": 4,
         "total": 4
       },
-      "checkedAt": "2026-12-29T22:17:36.793Z",
-      "durationMs": 16846,
+      "checkedAt": "2026-12-30T06:47:00.404Z",
+      "durationMs": 4943,
       "history": [
-        {
-          "at": "2026-12-20T13:32:52.784Z",
-          "status": "partial",
-          "ok": 3,
-          "tested": 4
-        },
         {
           "at": "2026-12-20T15:14:09.882Z",
           "status": "partial",
@@ -341,6 +335,12 @@
         },
         {
           "at": "2026-12-29T22:15:30.319Z",
+          "status": "partial",
+          "ok": 3,
+          "tested": 4
+        },
+        {
+          "at": "2026-12-30T06:43:22.876Z",
           "status": "partial",
           "ok": 3,
           "tested": 4
@@ -372,7 +372,7 @@
           "tested": true,
           "ok": false,
           "networkError": false,
-          "ms": 966,
+          "ms": 2101,
           "error": "取流检测失败：HTTP 502",
           "urlHost": null,
           "quality": "128k"
@@ -384,7 +384,7 @@
           "tested": true,
           "ok": true,
           "networkError": false,
-          "ms": 1036,
+          "ms": 1181,
           "error": null,
           "urlHost": null,
           "quality": "128k"
@@ -396,7 +396,7 @@
           "tested": true,
           "ok": false,
           "networkError": false,
-          "ms": 1914,
+          "ms": 2829,
           "error": "取流检测失败",
           "urlHost": null,
           "quality": "128k"
@@ -406,10 +406,10 @@
           "name": "网易云",
           "declared": true,
           "tested": true,
-          "ok": true,
+          "ok": false,
           "networkError": false,
-          "ms": 1312,
-          "error": null,
+          "ms": 1507,
+          "error": "取流检测失败：HTTP 502",
           "urlHost": null,
           "quality": "128k"
         },
@@ -420,7 +420,7 @@
           "tested": true,
           "ok": false,
           "networkError": false,
-          "ms": 1789,
+          "ms": 1769,
           "error": "取流检测失败",
           "urlHost": null,
           "quality": "128k"
@@ -439,19 +439,13 @@
         }
       ],
       "stats": {
-        "ok": 2,
+        "ok": 1,
         "tested": 5,
         "total": 6
       },
-      "checkedAt": "2026-12-29T22:18:15.256Z",
-      "durationMs": 4608,
+      "checkedAt": "2026-12-30T06:47:29.360Z",
+      "durationMs": 7087,
       "history": [
-        {
-          "at": "2026-12-20T13:32:52.784Z",
-          "status": "partial",
-          "ok": 2,
-          "tested": 5
-        },
         {
           "at": "2026-12-20T15:14:09.882Z",
           "status": "partial",
@@ -697,6 +691,12 @@
           "status": "partial",
           "ok": 2,
           "tested": 5
+        },
+        {
+          "at": "2026-12-30T06:43:22.876Z",
+          "status": "partial",
+          "ok": 1,
+          "tested": 5
         }
       ]
     },
@@ -714,7 +714,7 @@
       "description": "融合多源之精华，全平台母带/全景声，智能缓存+并发/顺序Fallback，支持酷我代理解密、ChKSz API。",
       "homepage": "https://github.com/your-repo/HuiBiAggregate",
       "expire": null,
-      "status": "partial",
+      "status": "unavailable",
       "initOk": true,
       "initError": null,
       "platforms": [
@@ -725,7 +725,7 @@
           "tested": true,
           "ok": false,
           "networkError": false,
-          "ms": 40008,
+          "ms": 40007,
           "error": "取流检测超时",
           "urlHost": null,
           "quality": "128k"
@@ -735,10 +735,10 @@
           "name": "网易云",
           "declared": true,
           "tested": true,
-          "ok": true,
+          "ok": false,
           "networkError": false,
-          "ms": 6957,
-          "error": null,
+          "ms": 37184,
+          "error": "拉流返回非音频内容",
           "urlHost": null,
           "quality": "128k"
         },
@@ -749,7 +749,7 @@
           "tested": true,
           "ok": false,
           "networkError": false,
-          "ms": 439,
+          "ms": 542,
           "error": "拉流失败：HTTP 400",
           "urlHost": null,
           "quality": "128k"
@@ -759,10 +759,10 @@
           "name": "酷狗",
           "declared": true,
           "tested": true,
-          "ok": true,
+          "ok": false,
           "networkError": false,
-          "ms": 2299,
-          "error": null,
+          "ms": 40005,
+          "error": "取流检测超时",
           "urlHost": null,
           "quality": "128k"
         },
@@ -771,28 +771,22 @@
           "name": "咪咕",
           "declared": true,
           "tested": true,
-          "ok": true,
-          "networkError": false,
-          "ms": 17358,
-          "error": null,
+          "ok": false,
+          "networkError": true,
+          "ms": 18032,
+          "error": "取流检测网络失败：ECONNREFUSED",
           "urlHost": null,
           "quality": "128k"
         }
       ],
       "stats": {
-        "ok": 3,
+        "ok": 0,
         "tested": 5,
         "total": 5
       },
-      "checkedAt": "2026-12-29T22:17:13.231Z",
-      "durationMs": 40012,
+      "checkedAt": "2026-12-30T06:46:20.388Z",
+      "durationMs": 40016,
       "history": [
-        {
-          "at": "2026-12-20T13:32:52.784Z",
-          "status": "partial",
-          "ok": 1,
-          "tested": 5
-        },
         {
           "at": "2026-12-20T15:14:09.882Z",
           "status": "partial",
@@ -1037,6 +1031,12 @@
           "at": "2026-12-29T22:15:30.319Z",
           "status": "partial",
           "ok": 3,
+          "tested": 5
+        },
+        {
+          "at": "2026-12-30T06:43:22.876Z",
+          "status": "unavailable",
+          "ok": 0,
           "tested": 5
         }
       ]
@@ -1055,7 +1055,7 @@
       "description": "基于安妮独家音源v4 + 星海音乐源v3.2.12 重构，v3.1.0 起按墨澜聚合音源 + 星海音乐源架构重写代码组织",
       "homepage": "https://Jsnzkpg.github.io",
       "expire": null,
-      "status": "partial",
+      "status": "unavailable",
       "initOk": true,
       "initError": null,
       "platforms": [
@@ -1064,10 +1064,10 @@
           "name": "网易云",
           "declared": true,
           "tested": true,
-          "ok": true,
+          "ok": false,
           "networkError": false,
-          "ms": 1073,
-          "error": null,
+          "ms": 20175,
+          "error": "取流检测失败",
           "urlHost": null,
           "quality": "128k"
         },
@@ -1078,7 +1078,7 @@
           "tested": true,
           "ok": false,
           "networkError": false,
-          "ms": 10720,
+          "ms": 27415,
           "error": "取流检测失败",
           "urlHost": null,
           "quality": "128k"
@@ -1088,10 +1088,10 @@
           "name": "酷我",
           "declared": true,
           "tested": true,
-          "ok": true,
+          "ok": false,
           "networkError": false,
-          "ms": 1838,
-          "error": null,
+          "ms": 10520,
+          "error": "取流检测失败",
           "urlHost": null,
           "quality": "128k"
         },
@@ -1100,10 +1100,10 @@
           "name": "酷狗",
           "declared": true,
           "tested": true,
-          "ok": true,
+          "ok": false,
           "networkError": false,
-          "ms": 965,
-          "error": null,
+          "ms": 20093,
+          "error": "取流检测失败",
           "urlHost": null,
           "quality": "128k"
         },
@@ -1112,28 +1112,22 @@
           "name": "咪咕",
           "declared": true,
           "tested": true,
-          "ok": true,
+          "ok": false,
           "networkError": false,
-          "ms": 6515,
-          "error": null,
+          "ms": 20002,
+          "error": "取流检测失败",
           "urlHost": null,
           "quality": "128k"
         }
       ],
       "stats": {
-        "ok": 4,
+        "ok": 0,
         "tested": 5,
         "total": 5
       },
-      "checkedAt": "2026-12-29T22:18:19.864Z",
-      "durationMs": 10723,
+      "checkedAt": "2026-12-30T06:47:36.447Z",
+      "durationMs": 27418,
       "history": [
-        {
-          "at": "2026-12-20T13:32:52.784Z",
-          "status": "unavailable",
-          "ok": 0,
-          "tested": 5
-        },
         {
           "at": "2026-12-20T15:14:09.882Z",
           "status": "unavailable",
@@ -1378,6 +1372,12 @@
           "at": "2026-12-29T22:15:30.319Z",
           "status": "partial",
           "ok": 4,
+          "tested": 5
+        },
+        {
+          "at": "2026-12-30T06:43:22.876Z",
+          "status": "unavailable",
+          "ok": 0,
           "tested": 5
         }
       ]
@@ -1405,10 +1405,10 @@
           "name": "QQ音乐",
           "declared": true,
           "tested": true,
-          "ok": true,
+          "ok": false,
           "networkError": false,
-          "ms": 4903,
-          "error": null,
+          "ms": 15113,
+          "error": "取流检测失败",
           "urlHost": null,
           "quality": "128k"
         },
@@ -1419,7 +1419,7 @@
           "tested": true,
           "ok": true,
           "networkError": false,
-          "ms": 4877,
+          "ms": 16232,
           "error": null,
           "urlHost": null,
           "quality": "128k"
@@ -1429,10 +1429,10 @@
           "name": "酷狗",
           "declared": true,
           "tested": true,
-          "ok": true,
-          "networkError": false,
-          "ms": 3505,
-          "error": null,
+          "ok": false,
+          "networkError": true,
+          "ms": 17937,
+          "error": "取流检测网络失败：ENOTFOUND",
           "urlHost": null,
           "quality": "128k"
         },
@@ -1441,10 +1441,10 @@
           "name": "酷我",
           "declared": true,
           "tested": true,
-          "ok": false,
+          "ok": true,
           "networkError": false,
-          "ms": 10903,
-          "error": "取流检测失败",
+          "ms": 19934,
+          "error": null,
           "urlHost": null,
           "quality": "128k"
         },
@@ -1455,7 +1455,7 @@
           "tested": true,
           "ok": false,
           "networkError": false,
-          "ms": 1960,
+          "ms": 2832,
           "error": "取流检测失败",
           "urlHost": null,
           "quality": "128k"
@@ -1467,19 +1467,19 @@
           "tested": true,
           "ok": true,
           "networkError": false,
-          "ms": 9880,
+          "ms": 12592,
           "error": null,
           "urlHost": null,
           "quality": "128k"
         }
       ],
       "stats": {
-        "ok": 4,
+        "ok": 3,
         "tested": 6,
         "total": 6
       },
-      "checkedAt": "2026-12-29T22:17:02.213Z",
-      "durationMs": 11019,
+      "checkedAt": "2026-12-30T06:46:12.093Z",
+      "durationMs": 20048,
       "history": [
         {
           "at": "2026-12-27T15:25:38.032Z",
@@ -1521,6 +1521,12 @@
           "at": "2026-12-29T22:15:30.319Z",
           "status": "partial",
           "ok": 4,
+          "tested": 6
+        },
+        {
+          "at": "2026-12-30T06:43:22.876Z",
+          "status": "partial",
+          "ok": 3,
           "tested": 6
         }
       ]
@@ -1550,7 +1556,7 @@
           "tested": true,
           "ok": true,
           "networkError": false,
-          "ms": 1046,
+          "ms": 1169,
           "error": null,
           "urlHost": null,
           "quality": "128k"
@@ -1562,7 +1568,7 @@
           "tested": true,
           "ok": false,
           "networkError": false,
-          "ms": 2494,
+          "ms": 2831,
           "error": "取流检测失败：HTTP 403",
           "urlHost": null,
           "quality": "128k"
@@ -1574,7 +1580,7 @@
           "tested": true,
           "ok": false,
           "networkError": false,
-          "ms": 1077,
+          "ms": 1760,
           "error": "取流检测失败：HTTP 403",
           "urlHost": null,
           "quality": "128k"
@@ -1584,10 +1590,10 @@
           "name": "酷狗",
           "declared": true,
           "tested": true,
-          "ok": true,
+          "ok": false,
           "networkError": false,
-          "ms": 3310,
-          "error": null,
+          "ms": 17786,
+          "error": "取流检测失败：HTTP 502",
           "urlHost": null,
           "quality": "128k"
         },
@@ -1596,10 +1602,10 @@
           "name": "咪咕",
           "declared": true,
           "tested": true,
-          "ok": true,
+          "ok": false,
           "networkError": false,
-          "ms": 6928,
-          "error": null,
+          "ms": 16661,
+          "error": "取流检测失败",
           "urlHost": null,
           "quality": "128k"
         },
@@ -1610,7 +1616,7 @@
           "tested": true,
           "ok": true,
           "networkError": false,
-          "ms": 3210,
+          "ms": 4251,
           "error": null,
           "urlHost": null,
           "quality": "128k"
@@ -1641,12 +1647,12 @@
         }
       ],
       "stats": {
-        "ok": 4,
+        "ok": 2,
         "tested": 6,
         "total": 8
       },
-      "checkedAt": "2026-12-29T22:17:16.946Z",
-      "durationMs": 6956,
+      "checkedAt": "2026-12-30T06:46:32.142Z",
+      "durationMs": 17808,
       "history": [
         {
           "at": "2026-12-26T14:57:16.388Z",
@@ -1712,6 +1718,12 @@
           "at": "2026-12-29T22:15:30.319Z",
           "status": "partial",
           "ok": 4,
+          "tested": 6
+        },
+        {
+          "at": "2026-12-30T06:43:22.876Z",
+          "status": "partial",
+          "ok": 2,
           "tested": 6
         }
       ]
@@ -1741,7 +1753,7 @@
           "tested": true,
           "ok": true,
           "networkError": false,
-          "ms": 3707,
+          "ms": 5215,
           "error": null,
           "urlHost": null,
           "quality": "128k"
@@ -1753,7 +1765,7 @@
           "tested": true,
           "ok": true,
           "networkError": false,
-          "ms": 3751,
+          "ms": 5151,
           "error": null,
           "urlHost": null,
           "quality": "128k"
@@ -1765,7 +1777,7 @@
           "tested": true,
           "ok": true,
           "networkError": false,
-          "ms": 4370,
+          "ms": 5441,
           "error": null,
           "urlHost": null,
           "quality": "128k"
@@ -1776,9 +1788,9 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "networkError": true,
+          "networkError": false,
           "ms": 8001,
-          "error": "取流检测网络失败：ENOTFOUND",
+          "error": "取流检测失败：HTTP 500",
           "urlHost": null,
           "quality": "128k"
         },
@@ -1789,7 +1801,7 @@
           "tested": true,
           "ok": true,
           "networkError": false,
-          "ms": 5014,
+          "ms": 5535,
           "error": null,
           "urlHost": null,
           "quality": "128k"
@@ -1800,15 +1812,9 @@
         "tested": 5,
         "total": 5
       },
-      "checkedAt": "2026-12-29T22:18:07.250Z",
+      "checkedAt": "2026-12-30T06:47:21.354Z",
       "durationMs": 8006,
       "history": [
-        {
-          "at": "2026-12-20T13:32:52.784Z",
-          "status": "partial",
-          "ok": 3,
-          "tested": 5
-        },
         {
           "at": "2026-12-20T15:14:09.882Z",
           "status": "partial",
@@ -2054,6 +2060,12 @@
           "status": "partial",
           "ok": 4,
           "tested": 5
+        },
+        {
+          "at": "2026-12-30T06:43:22.876Z",
+          "status": "partial",
+          "ok": 4,
+          "tested": 5
         }
       ]
     },
@@ -2071,7 +2083,7 @@
       "description": "墨澜 v2.4.1 / HelloWorld 261114 / 星海 v3.2.23 融合；平台级路由、静默降级、不弹换源",
       "homepage": "https://github.com/",
       "expire": null,
-      "status": "available",
+      "status": "partial",
       "initOk": true,
       "initError": null,
       "platforms": [
@@ -2082,7 +2094,7 @@
           "tested": true,
           "ok": true,
           "networkError": false,
-          "ms": 1182,
+          "ms": 2229,
           "error": null,
           "urlHost": null,
           "quality": "128k"
@@ -2094,7 +2106,7 @@
           "tested": true,
           "ok": true,
           "networkError": false,
-          "ms": 2337,
+          "ms": 1975,
           "error": null,
           "urlHost": null,
           "quality": "128k"
@@ -2106,7 +2118,7 @@
           "tested": true,
           "ok": true,
           "networkError": false,
-          "ms": 1042,
+          "ms": 5568,
           "error": null,
           "urlHost": null,
           "quality": "128k"
@@ -2116,10 +2128,10 @@
           "name": "酷我",
           "declared": true,
           "tested": true,
-          "ok": true,
+          "ok": false,
           "networkError": false,
-          "ms": 3423,
-          "error": null,
+          "ms": 5991,
+          "error": "取流检测失败：HTTP 403",
           "urlHost": null,
           "quality": "128k"
         },
@@ -2128,10 +2140,10 @@
           "name": "咪咕",
           "declared": true,
           "tested": true,
-          "ok": true,
+          "ok": false,
           "networkError": false,
-          "ms": 6966,
-          "error": null,
+          "ms": 17496,
+          "error": "取流检测失败",
           "urlHost": null,
           "quality": "128k"
         },
@@ -2142,26 +2154,20 @@
           "tested": true,
           "ok": true,
           "networkError": false,
-          "ms": 28740,
+          "ms": 26040,
           "error": null,
           "urlHost": null,
           "quality": "128k"
         }
       ],
       "stats": {
-        "ok": 6,
+        "ok": 4,
         "tested": 6,
         "total": 6
       },
-      "checkedAt": "2026-12-29T22:16:48.059Z",
-      "durationMs": 28886,
+      "checkedAt": "2026-12-30T06:45:54.220Z",
+      "durationMs": 26169,
       "history": [
-        {
-          "at": "2026-12-20T13:32:52.784Z",
-          "status": "available",
-          "ok": 6,
-          "tested": 6
-        },
         {
           "at": "2026-12-20T15:14:09.882Z",
           "status": "partial",
@@ -2406,6 +2412,12 @@
           "at": "2026-12-29T22:15:30.319Z",
           "status": "available",
           "ok": 6,
+          "tested": 6
+        },
+        {
+          "at": "2026-12-30T06:43:22.876Z",
+          "status": "partial",
+          "ok": 4,
           "tested": 6
         }
       ]
@@ -2433,10 +2445,10 @@
           "name": "网易云",
           "declared": true,
           "tested": true,
-          "ok": true,
+          "ok": false,
           "networkError": false,
-          "ms": 11737,
-          "error": null,
+          "ms": 14003,
+          "error": "取流检测超时",
           "urlHost": null,
           "quality": "128k"
         },
@@ -2445,10 +2457,10 @@
           "name": "酷我",
           "declared": true,
           "tested": true,
-          "ok": true,
-          "networkError": false,
-          "ms": 9457,
-          "error": null,
+          "ok": false,
+          "networkError": true,
+          "ms": 11480,
+          "error": "拉流网络失败：UND_ERR_CONNECT_TIMEOUT",
           "urlHost": null,
           "quality": "128k"
         },
@@ -2459,8 +2471,8 @@
           "tested": true,
           "ok": false,
           "networkError": false,
-          "ms": 14001,
-          "error": "取流检测超时",
+          "ms": 11592,
+          "error": "取流检测网络失败：ENOTFOUND",
           "urlHost": null,
           "quality": "128k"
         },
@@ -2469,10 +2481,10 @@
           "name": "酷狗",
           "declared": true,
           "tested": true,
-          "ok": true,
+          "ok": false,
           "networkError": false,
-          "ms": 9810,
-          "error": null,
+          "ms": 11504,
+          "error": "取流检测超时",
           "urlHost": null,
           "quality": "128k"
         },
@@ -2483,26 +2495,20 @@
           "tested": true,
           "ok": true,
           "networkError": false,
-          "ms": 9692,
+          "ms": 5303,
           "error": null,
           "urlHost": null,
           "quality": "128k"
         }
       ],
       "stats": {
-        "ok": 4,
+        "ok": 1,
         "tested": 5,
         "total": 5
       },
-      "checkedAt": "2026-12-29T22:17:53.243Z",
+      "checkedAt": "2026-12-30T06:47:02.289Z",
       "durationMs": 14007,
       "history": [
-        {
-          "at": "2026-12-20T13:32:52.784Z",
-          "status": "partial",
-          "ok": 2,
-          "tested": 5
-        },
         {
           "at": "2026-12-20T15:14:09.882Z",
           "status": "partial",
@@ -2747,6 +2753,12 @@
           "at": "2026-12-29T22:15:30.319Z",
           "status": "partial",
           "ok": 4,
+          "tested": 5
+        },
+        {
+          "at": "2026-12-30T06:43:22.876Z",
+          "status": "partial",
+          "ok": 1,
           "tested": 5
         }
       ]
@@ -2776,7 +2788,7 @@
           "tested": true,
           "ok": true,
           "networkError": false,
-          "ms": 9221,
+          "ms": 8094,
           "error": null,
           "urlHost": null,
           "quality": "128k"
@@ -2788,7 +2800,7 @@
           "tested": true,
           "ok": true,
           "networkError": false,
-          "ms": 8560,
+          "ms": 7386,
           "error": null,
           "urlHost": null,
           "quality": "128k"
@@ -2798,10 +2810,10 @@
           "name": "酷狗",
           "declared": true,
           "tested": true,
-          "ok": true,
+          "ok": false,
           "networkError": false,
-          "ms": 8179,
-          "error": null,
+          "ms": 16002,
+          "error": "取流检测失败",
           "urlHost": null,
           "quality": "128k"
         },
@@ -2811,9 +2823,9 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "networkError": false,
-          "ms": 8001,
-          "error": "取流检测失败：HTTP 403",
+          "networkError": true,
+          "ms": 7060,
+          "error": "取流检测网络失败：ETIMEDOUT",
           "urlHost": null,
           "quality": "128k"
         },
@@ -2824,26 +2836,20 @@
           "tested": true,
           "ok": true,
           "networkError": false,
-          "ms": 8865,
+          "ms": 7399,
           "error": null,
           "urlHost": null,
           "quality": "128k"
         }
       ],
       "stats": {
-        "ok": 4,
+        "ok": 3,
         "tested": 5,
         "total": 5
       },
-      "checkedAt": "2026-12-29T22:17:53.639Z",
-      "durationMs": 9224,
+      "checkedAt": "2026-12-30T06:47:05.347Z",
+      "durationMs": 16007,
       "history": [
-        {
-          "at": "2026-12-20T13:32:52.784Z",
-          "status": "partial",
-          "ok": 2,
-          "tested": 5
-        },
         {
           "at": "2026-12-20T15:14:09.882Z",
           "status": "partial",
@@ -3089,6 +3095,12 @@
           "status": "partial",
           "ok": 4,
           "tested": 5
+        },
+        {
+          "at": "2026-12-30T06:43:22.876Z",
+          "status": "partial",
+          "ok": 3,
+          "tested": 5
         }
       ]
     },
@@ -3106,7 +3118,7 @@
       "description": "GDAPI | 聚合 | ChKSz API | 全平台支持 24bit FLAC；QQ 音源部分时段不可用（会尽量维持）｜建议与反馈：https://yy.kxwa.top/survey.php?k=192ee708d4721bc9077f8f1738296c1b",
       "homepage": "https://zddyr.top/",
       "expire": null,
-      "status": "partial",
+      "status": "unavailable",
       "initOk": true,
       "initError": null,
       "platforms": [
@@ -3115,10 +3127,10 @@
           "name": "网易云",
           "declared": true,
           "tested": true,
-          "ok": true,
+          "ok": false,
           "networkError": false,
-          "ms": 2449,
-          "error": null,
+          "ms": 23998,
+          "error": "取流检测失败",
           "urlHost": null,
           "quality": "128k"
         },
@@ -3129,8 +3141,8 @@
           "tested": true,
           "ok": false,
           "networkError": false,
-          "ms": 4821,
-          "error": "取流检测失败：HTTP 503",
+          "ms": 11998,
+          "error": "取流检测失败",
           "urlHost": null,
           "quality": "128k"
         },
@@ -3139,10 +3151,10 @@
           "name": "酷狗",
           "declared": true,
           "tested": true,
-          "ok": true,
+          "ok": false,
           "networkError": false,
-          "ms": 2905,
-          "error": null,
+          "ms": 11998,
+          "error": "取流检测失败",
           "urlHost": null,
           "quality": "128k"
         },
@@ -3151,10 +3163,10 @@
           "name": "酷我",
           "declared": true,
           "tested": true,
-          "ok": true,
+          "ok": false,
           "networkError": false,
-          "ms": 4417,
-          "error": null,
+          "ms": 5998,
+          "error": "取流检测失败",
           "urlHost": null,
           "quality": "128k"
         },
@@ -3163,10 +3175,10 @@
           "name": "咪咕",
           "declared": true,
           "tested": true,
-          "ok": true,
+          "ok": false,
           "networkError": false,
-          "ms": 4827,
-          "error": null,
+          "ms": 11998,
+          "error": "取流检测失败",
           "urlHost": null,
           "quality": "128k"
         },
@@ -3177,26 +3189,20 @@
           "tested": true,
           "ok": false,
           "networkError": false,
-          "ms": 23313,
-          "error": "拉流超时",
+          "ms": 11998,
+          "error": "取流检测失败",
           "urlHost": null,
           "quality": "128k"
         }
       ],
       "stats": {
-        "ok": 4,
+        "ok": 0,
         "tested": 6,
         "total": 6
       },
-      "checkedAt": "2026-12-29T22:18:02.865Z",
-      "durationMs": 23322,
+      "checkedAt": "2026-12-30T06:47:16.296Z",
+      "durationMs": 24005,
       "history": [
-        {
-          "at": "2026-12-20T13:32:52.784Z",
-          "status": "partial",
-          "ok": 4,
-          "tested": 6
-        },
         {
           "at": "2026-12-20T15:14:09.882Z",
           "status": "partial",
@@ -3441,6 +3447,12 @@
           "at": "2026-12-29T22:15:30.319Z",
           "status": "partial",
           "ok": 4,
+          "tested": 6
+        },
+        {
+          "at": "2026-12-30T06:43:22.876Z",
+          "status": "unavailable",
+          "ok": 0,
           "tested": 6
         }
       ]
@@ -3470,7 +3482,7 @@
           "tested": true,
           "ok": true,
           "networkError": false,
-          "ms": 1138,
+          "ms": 1521,
           "error": null,
           "urlHost": null,
           "quality": "128k"
@@ -3482,7 +3494,7 @@
           "tested": true,
           "ok": true,
           "networkError": false,
-          "ms": 1579,
+          "ms": 3568,
           "error": null,
           "urlHost": null,
           "quality": "128k"
@@ -3492,10 +3504,10 @@
           "name": "酷我",
           "declared": true,
           "tested": true,
-          "ok": true,
-          "networkError": false,
-          "ms": 4939,
-          "error": null,
+          "ok": false,
+          "networkError": true,
+          "ms": 12335,
+          "error": "拉流网络失败：UND_ERR_CONNECT_TIMEOUT",
           "urlHost": null,
           "quality": "128k"
         },
@@ -3506,7 +3518,7 @@
           "tested": true,
           "ok": false,
           "networkError": false,
-          "ms": 12830,
+          "ms": 9799,
           "error": "取流检测失败：HTTP 403",
           "urlHost": null,
           "quality": "128k"
@@ -3518,7 +3530,7 @@
           "tested": true,
           "ok": false,
           "networkError": false,
-          "ms": 12887,
+          "ms": 9786,
           "error": "取流检测失败：HTTP 403",
           "urlHost": null,
           "quality": "128k"
@@ -3530,26 +3542,20 @@
           "tested": true,
           "ok": true,
           "networkError": false,
-          "ms": 1732,
+          "ms": 1589,
           "error": null,
           "urlHost": null,
           "quality": "128k"
         }
       ],
       "stats": {
-        "ok": 4,
+        "ok": 3,
         "tested": 6,
         "total": 6
       },
-      "checkedAt": "2026-12-29T22:17:23.899Z",
-      "durationMs": 12894,
+      "checkedAt": "2026-12-30T06:46:49.949Z",
+      "durationMs": 12340,
       "history": [
-        {
-          "at": "2026-12-20T13:32:52.784Z",
-          "status": "partial",
-          "ok": 4,
-          "tested": 6
-        },
         {
           "at": "2026-12-20T15:14:09.882Z",
           "status": "partial",
@@ -3795,6 +3801,12 @@
           "status": "partial",
           "ok": 4,
           "tested": 6
+        },
+        {
+          "at": "2026-12-30T06:43:22.876Z",
+          "status": "partial",
+          "ok": 3,
+          "tested": 6
         }
       ]
     },
@@ -3812,7 +3824,7 @@
       "description": "交流群组:https://t.me/yus_share",
       "homepage": "https://github.com/lyswhut/lx-music-desktop",
       "expire": null,
-      "status": "available",
+      "status": "partial",
       "initOk": true,
       "initError": null,
       "platforms": [
@@ -3823,7 +3835,7 @@
           "tested": true,
           "ok": true,
           "networkError": false,
-          "ms": 3558,
+          "ms": 4318,
           "error": null,
           "urlHost": null,
           "quality": "128k"
@@ -3833,10 +3845,10 @@
           "name": "网易云",
           "declared": true,
           "tested": true,
-          "ok": true,
-          "networkError": false,
-          "ms": 2420,
-          "error": null,
+          "ok": false,
+          "networkError": true,
+          "ms": 18624,
+          "error": "取流检测网络失败：ETIMEDOUT",
           "urlHost": null,
           "quality": "128k"
         },
@@ -3845,10 +3857,10 @@
           "name": "酷狗",
           "declared": true,
           "tested": true,
-          "ok": true,
+          "ok": false,
           "networkError": false,
-          "ms": 3159,
-          "error": null,
+          "ms": 17866,
+          "error": "取流检测失败",
           "urlHost": null,
           "quality": "128k"
         },
@@ -3859,7 +3871,7 @@
           "tested": true,
           "ok": true,
           "networkError": false,
-          "ms": 1557,
+          "ms": 3821,
           "error": null,
           "urlHost": null,
           "quality": "128k"
@@ -3869,21 +3881,21 @@
           "name": "咪咕",
           "declared": true,
           "tested": true,
-          "ok": true,
+          "ok": false,
           "networkError": false,
-          "ms": 12737,
-          "error": null,
+          "ms": 18624,
+          "error": "取流检测失败",
           "urlHost": null,
           "quality": "128k"
         }
       ],
       "stats": {
-        "ok": 5,
+        "ok": 2,
         "tested": 5,
         "total": 5
       },
-      "checkedAt": "2026-12-29T22:16:35.253Z",
-      "durationMs": 12807,
+      "checkedAt": "2026-12-30T06:45:35.538Z",
+      "durationMs": 18683,
       "history": [
         {
           "at": "2026-12-28T19:11:10.752Z",
@@ -3907,6 +3919,12 @@
           "at": "2026-12-29T22:15:30.319Z",
           "status": "available",
           "ok": 5,
+          "tested": 5
+        },
+        {
+          "at": "2026-12-30T06:43:22.876Z",
+          "status": "partial",
+          "ok": 2,
           "tested": 5
         }
       ]
@@ -3935,9 +3953,9 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "networkError": false,
-          "ms": 503,
-          "error": "取流检测失败",
+          "networkError": true,
+          "ms": 810,
+          "error": "取流检测网络失败：ETIMEDOUT",
           "urlHost": null,
           "quality": "128k"
         },
@@ -3946,10 +3964,10 @@
           "name": "酷狗",
           "declared": true,
           "tested": true,
-          "ok": true,
+          "ok": false,
           "networkError": false,
-          "ms": 526,
-          "error": null,
+          "ms": 40001,
+          "error": "取流检测超时",
           "urlHost": null,
           "quality": "128k"
         },
@@ -3959,9 +3977,9 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "networkError": true,
-          "ms": 28397,
-          "error": "取流检测网络失败：UND_ERR_CONNECT_TIMEOUT",
+          "networkError": false,
+          "ms": 40002,
+          "error": "取流检测超时",
           "urlHost": null,
           "quality": "128k"
         },
@@ -3972,7 +3990,7 @@
           "tested": true,
           "ok": true,
           "networkError": false,
-          "ms": 1883,
+          "ms": 19995,
           "error": null,
           "urlHost": null,
           "quality": "128k"
@@ -3982,10 +4000,10 @@
           "name": "咪咕",
           "declared": true,
           "tested": true,
-          "ok": true,
+          "ok": false,
           "networkError": false,
-          "ms": 2988,
-          "error": null,
+          "ms": 20559,
+          "error": "取流检测超时",
           "urlHost": null,
           "quality": "128k"
         },
@@ -4003,19 +4021,13 @@
         }
       ],
       "stats": {
-        "ok": 3,
+        "ok": 1,
         "tested": 5,
         "total": 6
       },
-      "checkedAt": "2026-12-29T22:16:33.811Z",
-      "durationMs": 28400,
+      "checkedAt": "2026-12-30T06:45:32.087Z",
+      "durationMs": 40005,
       "history": [
-        {
-          "at": "2026-12-20T13:32:52.784Z",
-          "status": "unavailable",
-          "ok": 0,
-          "tested": 5
-        },
         {
           "at": "2026-12-20T15:14:09.882Z",
           "status": "unavailable",
@@ -4260,6 +4272,12 @@
           "at": "2026-12-29T22:15:30.319Z",
           "status": "partial",
           "ok": 3,
+          "tested": 5
+        },
+        {
+          "at": "2026-12-30T06:43:22.876Z",
+          "status": "partial",
+          "ok": 1,
           "tested": 5
         }
       ]
@@ -4278,7 +4296,7 @@
       "description": "聚合音源，进群链接 https://t.me/gydjlfk",
       "homepage": null,
       "expire": null,
-      "status": "unavailable",
+      "status": "partial",
       "initOk": true,
       "initError": null,
       "platforms": [
@@ -4289,7 +4307,7 @@
           "tested": true,
           "ok": false,
           "networkError": false,
-          "ms": 3399,
+          "ms": 4673,
           "error": "取流检测失败：HTTP 404",
           "urlHost": null,
           "quality": "128k"
@@ -4301,7 +4319,7 @@
           "tested": true,
           "ok": false,
           "networkError": false,
-          "ms": 3635,
+          "ms": 12567,
           "error": "取流检测失败：HTTP 404",
           "urlHost": null,
           "quality": "128k"
@@ -4311,10 +4329,10 @@
           "name": "酷我",
           "declared": true,
           "tested": true,
-          "ok": false,
+          "ok": true,
           "networkError": false,
-          "ms": 1661,
-          "error": "拉流失败：HTTP 410",
+          "ms": 1791,
+          "error": null,
           "urlHost": null,
           "quality": "128k"
         },
@@ -4325,7 +4343,7 @@
           "tested": true,
           "ok": false,
           "networkError": false,
-          "ms": 1765,
+          "ms": 11283,
           "error": "取流检测失败：HTTP 404",
           "urlHost": null,
           "quality": "128k"
@@ -4337,7 +4355,7 @@
           "tested": true,
           "ok": false,
           "networkError": false,
-          "ms": 3568,
+          "ms": 4143,
           "error": "取流检测失败：HTTP 404",
           "urlHost": null,
           "quality": "128k"
@@ -4349,26 +4367,20 @@
           "tested": true,
           "ok": false,
           "networkError": false,
-          "ms": 2060,
+          "ms": 2299,
           "error": "取流检测失败",
           "urlHost": null,
           "quality": "128k"
         }
       ],
       "stats": {
-        "ok": 0,
+        "ok": 1,
         "tested": 6,
         "total": 6
       },
-      "checkedAt": "2026-12-29T22:16:31.609Z",
-      "durationMs": 3639,
+      "checkedAt": "2026-12-30T06:45:22.965Z",
+      "durationMs": 12571,
       "history": [
-        {
-          "at": "2026-12-20T13:32:52.784Z",
-          "status": "partial",
-          "ok": 1,
-          "tested": 6
-        },
         {
           "at": "2026-12-20T15:14:09.882Z",
           "status": "unavailable",
@@ -4613,6 +4625,12 @@
           "at": "2026-12-29T22:15:30.319Z",
           "status": "unavailable",
           "ok": 0,
+          "tested": 6
+        },
+        {
+          "at": "2026-12-30T06:43:22.876Z",
+          "status": "partial",
+          "ok": 1,
           "tested": 6
         }
       ]
@@ -4642,7 +4660,7 @@
           "tested": true,
           "ok": false,
           "networkError": true,
-          "ms": 882,
+          "ms": 844,
           "error": "拉流网络失败：ENOTFOUND",
           "urlHost": null,
           "quality": "128k"
@@ -4654,7 +4672,7 @@
           "tested": true,
           "ok": false,
           "networkError": true,
-          "ms": 386,
+          "ms": 545,
           "error": "拉流网络失败：ENOTFOUND",
           "urlHost": null,
           "quality": "128k"
@@ -4666,7 +4684,7 @@
           "tested": true,
           "ok": false,
           "networkError": true,
-          "ms": 882,
+          "ms": 804,
           "error": "拉流网络失败：ENOTFOUND",
           "urlHost": null,
           "quality": "128k"
@@ -4678,7 +4696,7 @@
           "tested": true,
           "ok": false,
           "networkError": false,
-          "ms": 2195,
+          "ms": 2500,
           "error": "取流检测失败",
           "urlHost": null,
           "quality": "128k"
@@ -4689,15 +4707,9 @@
         "tested": 4,
         "total": 4
       },
-      "checkedAt": "2026-12-29T22:16:10.913Z",
-      "durationMs": 2197,
+      "checkedAt": "2026-12-30T06:44:51.497Z",
+      "durationMs": 2504,
       "history": [
-        {
-          "at": "2026-12-20T13:32:52.784Z",
-          "status": "unavailable",
-          "ok": 0,
-          "tested": 4
-        },
         {
           "at": "2026-12-20T15:14:09.882Z",
           "status": "unavailable",
@@ -4940,6 +4952,12 @@
         },
         {
           "at": "2026-12-29T22:15:30.319Z",
+          "status": "unavailable",
+          "ok": 0,
+          "tested": 4
+        },
+        {
+          "at": "2026-12-30T06:43:22.876Z",
           "status": "unavailable",
           "ok": 0,
           "tested": 4
@@ -4971,7 +4989,7 @@
           "tested": true,
           "ok": true,
           "networkError": false,
-          "ms": 2765,
+          "ms": 3541,
           "error": null,
           "urlHost": null,
           "quality": "128k"
@@ -4981,10 +4999,10 @@
           "name": "网易云",
           "declared": true,
           "tested": true,
-          "ok": true,
+          "ok": false,
           "networkError": false,
-          "ms": 4131,
-          "error": null,
+          "ms": 20986,
+          "error": "拉流返回非音频内容",
           "urlHost": null,
           "quality": "128k"
         },
@@ -4994,9 +5012,9 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "networkError": false,
-          "ms": 2236,
-          "error": "取流检测失败",
+          "networkError": true,
+          "ms": 1311,
+          "error": "取流检测网络失败：ETIMEDOUT",
           "urlHost": null,
           "quality": "128k"
         },
@@ -5005,10 +5023,10 @@
           "name": "酷狗",
           "declared": true,
           "tested": true,
-          "ok": true,
+          "ok": false,
           "networkError": false,
-          "ms": 2370,
-          "error": null,
+          "ms": 10001,
+          "error": "取流检测失败",
           "urlHost": null,
           "quality": "128k"
         },
@@ -5017,21 +5035,21 @@
           "name": "咪咕",
           "declared": true,
           "tested": true,
-          "ok": true,
+          "ok": false,
           "networkError": false,
-          "ms": 7086,
-          "error": null,
+          "ms": 28951,
+          "error": "取流检测失败",
           "urlHost": null,
           "quality": "128k"
         }
       ],
       "stats": {
-        "ok": 4,
+        "ok": 1,
         "tested": 5,
         "total": 5
       },
-      "checkedAt": "2026-12-29T22:16:16.755Z",
-      "durationMs": 7099,
+      "checkedAt": "2026-12-30T06:44:54.000Z",
+      "durationMs": 28964,
       "history": [
         {
           "at": "2026-12-27T15:25:38.032Z",
@@ -5074,6 +5092,12 @@
           "status": "partial",
           "ok": 4,
           "tested": 5
+        },
+        {
+          "at": "2026-12-30T06:43:22.876Z",
+          "status": "partial",
+          "ok": 1,
+          "tested": 5
         }
       ]
     },
@@ -5102,8 +5126,8 @@
           "tested": true,
           "ok": false,
           "networkError": false,
-          "ms": 13471,
-          "error": "拉流失败：HTTP 520",
+          "ms": 17412,
+          "error": "拉流失败：HTTP 522",
           "urlHost": null,
           "quality": "128k"
         },
@@ -5114,8 +5138,8 @@
           "tested": true,
           "ok": false,
           "networkError": false,
-          "ms": 13892,
-          "error": "拉流失败：HTTP 520",
+          "ms": 20039,
+          "error": "拉流失败：HTTP 522",
           "urlHost": null,
           "quality": "128k"
         },
@@ -5126,7 +5150,7 @@
           "tested": true,
           "ok": false,
           "networkError": false,
-          "ms": 3253,
+          "ms": 11716,
           "error": "拉流失败：HTTP 403",
           "urlHost": null,
           "quality": "128k"
@@ -5138,8 +5162,8 @@
           "tested": true,
           "ok": false,
           "networkError": false,
-          "ms": 10596,
-          "error": "拉流失败：HTTP 522",
+          "ms": 10758,
+          "error": "拉流失败：HTTP 520",
           "urlHost": null,
           "quality": "128k"
         },
@@ -5150,7 +5174,7 @@
           "tested": true,
           "ok": false,
           "networkError": false,
-          "ms": 15462,
+          "ms": 19097,
           "error": "拉流失败：HTTP 522",
           "urlHost": null,
           "quality": "128k"
@@ -5161,15 +5185,9 @@
         "tested": 5,
         "total": 5
       },
-      "checkedAt": "2026-12-29T22:16:13.110Z",
-      "durationMs": 18499,
+      "checkedAt": "2026-12-30T06:44:52.698Z",
+      "durationMs": 23070,
       "history": [
-        {
-          "at": "2026-12-20T13:32:52.784Z",
-          "status": "unavailable",
-          "ok": 0,
-          "tested": 5
-        },
         {
           "at": "2026-12-20T15:14:09.882Z",
           "status": "unavailable",
@@ -5412,6 +5430,12 @@
         },
         {
           "at": "2026-12-29T22:15:30.319Z",
+          "status": "unavailable",
+          "ok": 0,
+          "tested": 5
+        },
+        {
+          "at": "2026-12-30T06:43:22.876Z",
           "status": "unavailable",
           "ok": 0,
           "tested": 5
@@ -5443,7 +5467,7 @@
           "tested": true,
           "ok": true,
           "networkError": false,
-          "ms": 4784,
+          "ms": 6304,
           "error": null,
           "urlHost": null,
           "quality": "128k"
@@ -5453,10 +5477,10 @@
           "name": "网易云",
           "declared": true,
           "tested": true,
-          "ok": true,
+          "ok": false,
           "networkError": false,
-          "ms": 5477,
-          "error": null,
+          "ms": 11438,
+          "error": "取流检测失败：HTTP 403",
           "urlHost": null,
           "quality": "128k"
         },
@@ -5467,7 +5491,7 @@
           "tested": true,
           "ok": false,
           "networkError": false,
-          "ms": 765,
+          "ms": 1167,
           "error": "取流检测失败：HTTP 403",
           "urlHost": null,
           "quality": "128k"
@@ -5479,26 +5503,20 @@
           "tested": true,
           "ok": false,
           "networkError": false,
-          "ms": 3059,
+          "ms": 4534,
           "error": "取流检测失败：HTTP 403",
           "urlHost": null,
           "quality": "128k"
         }
       ],
       "stats": {
-        "ok": 2,
+        "ok": 1,
         "tested": 4,
         "total": 4
       },
-      "checkedAt": "2026-12-29T22:16:28.332Z",
-      "durationMs": 5479,
+      "checkedAt": "2026-12-30T06:45:20.646Z",
+      "durationMs": 11441,
       "history": [
-        {
-          "at": "2026-12-20T13:32:52.784Z",
-          "status": "partial",
-          "ok": 1,
-          "tested": 4
-        },
         {
           "at": "2026-12-20T15:14:09.882Z",
           "status": "unavailable",
@@ -5743,6 +5761,12 @@
           "at": "2026-12-29T22:15:30.319Z",
           "status": "partial",
           "ok": 2,
+          "tested": 4
+        },
+        {
+          "at": "2026-12-30T06:43:22.876Z",
+          "status": "partial",
+          "ok": 1,
           "tested": 4
         }
       ]
@@ -5772,7 +5796,7 @@
           "tested": true,
           "ok": false,
           "networkError": false,
-          "ms": 4477,
+          "ms": 4876,
           "error": "取流检测失败：HTTP 404",
           "urlHost": null,
           "quality": "128k"
@@ -5784,7 +5808,7 @@
           "tested": true,
           "ok": false,
           "networkError": false,
-          "ms": 1479,
+          "ms": 3424,
           "error": "取流检测失败",
           "urlHost": null,
           "quality": "128k"
@@ -5796,7 +5820,7 @@
           "tested": true,
           "ok": true,
           "networkError": false,
-          "ms": 1569,
+          "ms": 1558,
           "error": null,
           "urlHost": null,
           "quality": "128k"
@@ -5808,7 +5832,7 @@
           "tested": true,
           "ok": false,
           "networkError": false,
-          "ms": 2172,
+          "ms": 2015,
           "error": "取流检测失败",
           "urlHost": null,
           "quality": "128k"
@@ -5819,15 +5843,9 @@
         "tested": 4,
         "total": 4
       },
-      "checkedAt": "2026-12-29T22:16:23.854Z",
-      "durationMs": 4479,
+      "checkedAt": "2026-12-30T06:45:15.768Z",
+      "durationMs": 4877,
       "history": [
-        {
-          "at": "2026-12-20T13:32:52.784Z",
-          "status": "partial",
-          "ok": 1,
-          "tested": 4
-        },
         {
           "at": "2026-12-20T15:14:09.882Z",
           "status": "unavailable",
@@ -6073,6 +6091,12 @@
           "status": "partial",
           "ok": 1,
           "tested": 4
+        },
+        {
+          "at": "2026-12-30T06:43:22.876Z",
+          "status": "partial",
+          "ok": 1,
+          "tested": 4
         }
       ]
     },
@@ -6090,7 +6114,7 @@
       "description": "固定源地址，服务端自动维护与切换上游音源",
       "homepage": "https://github.com/jiangbkvir/lxgateway",
       "expire": null,
-      "status": "available",
+      "status": "partial",
       "initOk": true,
       "initError": null,
       "platforms": [
@@ -6101,7 +6125,7 @@
           "tested": true,
           "ok": true,
           "networkError": false,
-          "ms": 5772,
+          "ms": 12959,
           "error": null,
           "urlHost": null,
           "quality": "128k"
@@ -6113,7 +6137,7 @@
           "tested": true,
           "ok": true,
           "networkError": false,
-          "ms": 2441,
+          "ms": 12722,
           "error": null,
           "urlHost": null,
           "quality": "128k"
@@ -6123,10 +6147,10 @@
           "name": "QQ音乐",
           "declared": true,
           "tested": true,
-          "ok": true,
+          "ok": false,
           "networkError": false,
-          "ms": 1854,
-          "error": null,
+          "ms": 40002,
+          "error": "取流检测超时",
           "urlHost": null,
           "quality": "128k"
         },
@@ -6135,10 +6159,10 @@
           "name": "网易云",
           "declared": true,
           "tested": true,
-          "ok": true,
+          "ok": false,
           "networkError": false,
-          "ms": 2245,
-          "error": null,
+          "ms": 40002,
+          "error": "取流检测超时",
           "urlHost": null,
           "quality": "128k"
         },
@@ -6149,7 +6173,7 @@
           "tested": true,
           "ok": true,
           "networkError": false,
-          "ms": 4808,
+          "ms": 11961,
           "error": null,
           "urlHost": null,
           "quality": "128k"
@@ -6173,7 +6197,7 @@
           "tested": true,
           "ok": true,
           "networkError": false,
-          "ms": 4479,
+          "ms": 5476,
           "error": null,
           "urlHost": null,
           "quality": "128k"
@@ -6228,12 +6252,12 @@
         }
       ],
       "stats": {
-        "ok": 6,
+        "ok": 4,
         "tested": 6,
         "total": 11
       },
-      "checkedAt": "2026-12-29T22:16:02.837Z",
-      "durationMs": 5776,
+      "checkedAt": "2026-12-30T06:44:12.692Z",
+      "durationMs": 40005,
       "history": [
         {
           "at": "2026-12-28T19:11:10.752Z",
@@ -6257,6 +6281,12 @@
           "at": "2026-12-29T22:15:30.319Z",
           "status": "available",
           "ok": 6,
+          "tested": 6
+        },
+        {
+          "at": "2026-12-30T06:43:22.876Z",
+          "status": "partial",
+          "ok": 4,
           "tested": 6
         }
       ]
@@ -6284,10 +6314,10 @@
           "name": "网易云",
           "declared": true,
           "tested": true,
-          "ok": true,
+          "ok": false,
           "networkError": false,
-          "ms": 883,
-          "error": null,
+          "ms": 21706,
+          "error": "拉流返回非音频内容",
           "urlHost": null,
           "quality": "128k"
         },
@@ -6298,7 +6328,7 @@
           "tested": true,
           "ok": false,
           "networkError": false,
-          "ms": 2296,
+          "ms": 19057,
           "error": "取流检测失败",
           "urlHost": null,
           "quality": "128k"
@@ -6310,7 +6340,7 @@
           "tested": true,
           "ok": true,
           "networkError": false,
-          "ms": 1066,
+          "ms": 17175,
           "error": null,
           "urlHost": null,
           "quality": "128k"
@@ -6320,28 +6350,22 @@
           "name": "酷我",
           "declared": true,
           "tested": true,
-          "ok": true,
-          "networkError": false,
-          "ms": 1618,
-          "error": null,
+          "ok": false,
+          "networkError": true,
+          "ms": 10379,
+          "error": "取流检测网络失败：ETIMEDOUT",
           "urlHost": null,
           "quality": "128k"
         }
       ],
       "stats": {
-        "ok": 3,
+        "ok": 1,
         "tested": 4,
         "total": 4
       },
-      "checkedAt": "2026-12-29T22:16:08.613Z",
-      "durationMs": 2300,
+      "checkedAt": "2026-12-30T06:44:29.788Z",
+      "durationMs": 21708,
       "history": [
-        {
-          "at": "2026-12-20T13:32:52.784Z",
-          "status": "partial",
-          "ok": 1,
-          "tested": 4
-        },
         {
           "at": "2026-12-20T15:14:09.882Z",
           "status": "partial",
@@ -6587,6 +6611,12 @@
           "status": "partial",
           "ok": 3,
           "tested": 4
+        },
+        {
+          "at": "2026-12-30T06:43:22.876Z",
+          "status": "partial",
+          "ok": 1,
+          "tested": 4
         }
       ]
     },
@@ -6604,7 +6634,7 @@
       "description": "aya `https://t.me/aya_app_tool`",
       "homepage": null,
       "expire": null,
-      "status": "partial",
+      "status": "unavailable",
       "initOk": true,
       "initError": null,
       "platforms": [
@@ -6615,7 +6645,7 @@
           "tested": true,
           "ok": false,
           "networkError": false,
-          "ms": 1091,
+          "ms": 1753,
           "error": "取流检测失败：HTTP 403",
           "urlHost": null,
           "quality": "128k"
@@ -6627,8 +6657,8 @@
           "tested": true,
           "ok": false,
           "networkError": true,
-          "ms": 1280,
-          "error": "取流检测网络失败：UND_ERR_SOCKET",
+          "ms": 686,
+          "error": "取流检测网络失败：ETIMEDOUT",
           "urlHost": null,
           "quality": "128k"
         },
@@ -6637,10 +6667,10 @@
           "name": "酷狗",
           "declared": true,
           "tested": true,
-          "ok": true,
-          "networkError": false,
-          "ms": 2269,
-          "error": null,
+          "ok": false,
+          "networkError": true,
+          "ms": 9683,
+          "error": "取流检测网络失败：UND_ERR_SOCKET",
           "urlHost": null,
           "quality": "128k"
         },
@@ -6651,26 +6681,20 @@
           "tested": true,
           "ok": false,
           "networkError": false,
-          "ms": 3081,
+          "ms": 1564,
           "error": "取流检测失败",
           "urlHost": null,
           "quality": "128k"
         }
       ],
       "stats": {
-        "ok": 1,
+        "ok": 0,
         "tested": 4,
         "total": 4
       },
-      "checkedAt": "2026-12-29T22:15:30.365Z",
-      "durationMs": 3221,
+      "checkedAt": "2026-12-30T06:43:22.917Z",
+      "durationMs": 9805,
       "history": [
-        {
-          "at": "2026-12-20T13:32:52.784Z",
-          "status": "unavailable",
-          "ok": 0,
-          "tested": 4
-        },
         {
           "at": "2026-12-20T15:14:09.882Z",
           "status": "unavailable",
@@ -6916,6 +6940,12 @@
           "status": "partial",
           "ok": 1,
           "tested": 4
+        },
+        {
+          "at": "2026-12-30T06:43:22.876Z",
+          "status": "unavailable",
+          "ok": 0,
+          "tested": 4
         }
       ]
     },
@@ -6944,7 +6974,7 @@
           "tested": true,
           "ok": true,
           "networkError": false,
-          "ms": 1766,
+          "ms": 987,
           "error": null,
           "urlHost": null,
           "quality": "128k"
@@ -6956,7 +6986,7 @@
           "tested": true,
           "ok": true,
           "networkError": false,
-          "ms": 1063,
+          "ms": 1991,
           "error": null,
           "urlHost": null,
           "quality": "128k"
@@ -6968,7 +6998,7 @@
           "tested": true,
           "ok": false,
           "networkError": false,
-          "ms": 6662,
+          "ms": 1054,
           "error": "取流检测失败：HTTP 502",
           "urlHost": null,
           "quality": "128k"
@@ -6980,7 +7010,7 @@
           "tested": true,
           "ok": true,
           "networkError": false,
-          "ms": 1974,
+          "ms": 1869,
           "error": null,
           "urlHost": null,
           "quality": "128k"
@@ -6992,7 +7022,7 @@
           "tested": true,
           "ok": false,
           "networkError": false,
-          "ms": 9224,
+          "ms": 9699,
           "error": "取流检测失败：HTTP 502",
           "urlHost": null,
           "quality": "128k"
@@ -7040,7 +7070,7 @@
           "tested": true,
           "ok": true,
           "networkError": false,
-          "ms": 2960,
+          "ms": 1820,
           "error": null,
           "urlHost": null,
           "quality": "128k"
@@ -7051,15 +7081,9 @@
         "tested": 6,
         "total": 9
       },
-      "checkedAt": "2026-12-29T22:15:30.322Z",
-      "durationMs": 9265,
+      "checkedAt": "2026-12-30T06:43:22.878Z",
+      "durationMs": 9735,
       "history": [
-        {
-          "at": "2026-12-20T13:32:52.784Z",
-          "status": "available",
-          "ok": 6,
-          "tested": 6
-        },
         {
           "at": "2026-12-20T15:14:09.882Z",
           "status": "partial",
@@ -7305,6 +7329,12 @@
           "status": "partial",
           "ok": 4,
           "tested": 6
+        },
+        {
+          "at": "2026-12-30T06:43:22.876Z",
+          "status": "partial",
+          "ok": 4,
+          "tested": 6
         }
       ]
     },
@@ -7322,7 +7352,7 @@
       "description": "禁止批量下载 2秒内最多4次请求",
       "homepage": null,
       "expire": null,
-      "status": "partial",
+      "status": "unavailable",
       "initOk": true,
       "initError": null,
       "platforms": [
@@ -7333,7 +7363,7 @@
           "tested": true,
           "ok": false,
           "networkError": false,
-          "ms": 3160,
+          "ms": 4724,
           "error": "取流检测失败：HTTP 403",
           "urlHost": null,
           "quality": "128k"
@@ -7345,8 +7375,8 @@
           "tested": true,
           "ok": false,
           "networkError": false,
-          "ms": 1324,
-          "error": "取流检测网络失败：UND_ERR_SOCKET",
+          "ms": 3324,
+          "error": "取流检测失败：HTTP 403",
           "urlHost": null,
           "quality": "128k"
         },
@@ -7357,8 +7387,8 @@
           "tested": true,
           "ok": false,
           "networkError": true,
-          "ms": 928,
-          "error": "取流检测网络失败：UND_ERR_SOCKET",
+          "ms": 2584,
+          "error": "取流检测网络失败：ETIMEDOUT",
           "urlHost": null,
           "quality": "128k"
         },
@@ -7367,10 +7397,10 @@
           "name": "酷狗",
           "declared": true,
           "tested": true,
-          "ok": true,
-          "networkError": false,
-          "ms": 1166,
-          "error": null,
+          "ok": false,
+          "networkError": true,
+          "ms": 17592,
+          "error": "取流检测网络失败：UND_ERR_SOCKET",
           "urlHost": null,
           "quality": "128k"
         },
@@ -7381,26 +7411,20 @@
           "tested": true,
           "ok": false,
           "networkError": true,
-          "ms": 1761,
+          "ms": 3850,
           "error": "取流检测网络失败：UND_ERR_SOCKET",
           "urlHost": null,
           "quality": "128k"
         }
       ],
       "stats": {
-        "ok": 1,
+        "ok": 0,
         "tested": 5,
         "total": 5
       },
-      "checkedAt": "2026-12-29T22:15:33.542Z",
-      "durationMs": 3202,
+      "checkedAt": "2026-12-30T06:43:32.614Z",
+      "durationMs": 17634,
       "history": [
-        {
-          "at": "2026-12-20T13:32:52.784Z",
-          "status": "unavailable",
-          "ok": 0,
-          "tested": 5
-        },
         {
           "at": "2026-12-20T15:14:09.882Z",
           "status": "unavailable",
@@ -7645,6 +7669,12 @@
           "at": "2026-12-29T22:15:30.319Z",
           "status": "partial",
           "ok": 1,
+          "tested": 5
+        },
+        {
+          "at": "2026-12-30T06:43:22.876Z",
+          "status": "unavailable",
+          "ok": 0,
           "tested": 5
         }
       ]
@@ -7674,7 +7704,7 @@
           "tested": true,
           "ok": false,
           "networkError": false,
-          "ms": 40004,
+          "ms": 40002,
           "error": "取流检测超时",
           "urlHost": null,
           "quality": "128k"
@@ -7686,7 +7716,7 @@
           "tested": true,
           "ok": true,
           "networkError": false,
-          "ms": 2464,
+          "ms": 4274,
           "error": null,
           "urlHost": null,
           "quality": "128k"
@@ -7698,7 +7728,7 @@
           "tested": true,
           "ok": false,
           "networkError": false,
-          "ms": 1585,
+          "ms": 1726,
           "error": "拉流失败：HTTP 400",
           "urlHost": null,
           "quality": "128k"
@@ -7710,7 +7740,7 @@
           "tested": true,
           "ok": true,
           "networkError": false,
-          "ms": 1860,
+          "ms": 32492,
           "error": null,
           "urlHost": null,
           "quality": "128k"
@@ -7733,15 +7763,9 @@
         "tested": 5,
         "total": 5
       },
-      "checkedAt": "2026-12-29T22:15:36.743Z",
+      "checkedAt": "2026-12-30T06:43:32.684Z",
       "durationMs": 40010,
       "history": [
-        {
-          "at": "2026-12-20T13:32:52.784Z",
-          "status": "unavailable",
-          "ok": 0,
-          "tested": 5
-        },
         {
           "at": "2026-12-20T15:14:09.882Z",
           "status": "unavailable",
@@ -7984,6 +8008,12 @@
         },
         {
           "at": "2026-12-29T22:15:30.319Z",
+          "status": "partial",
+          "ok": 2,
+          "tested": 5
+        },
+        {
+          "at": "2026-12-30T06:43:22.876Z",
           "status": "partial",
           "ok": 2,
           "tested": 5
@@ -8015,7 +8045,7 @@
           "tested": true,
           "ok": true,
           "networkError": false,
-          "ms": 10291,
+          "ms": 5612,
           "error": null,
           "urlHost": null,
           "quality": "128k"
@@ -8025,10 +8055,10 @@
           "name": "网易云",
           "declared": true,
           "tested": true,
-          "ok": true,
+          "ok": false,
           "networkError": false,
-          "ms": 2420,
-          "error": null,
+          "ms": 39536,
+          "error": "取流检测超时",
           "urlHost": null,
           "quality": "128k"
         },
@@ -8037,10 +8067,10 @@
           "name": "酷我",
           "declared": true,
           "tested": true,
-          "ok": true,
+          "ok": false,
           "networkError": false,
-          "ms": 3440,
-          "error": null,
+          "ms": 20001,
+          "error": "取流检测超时",
           "urlHost": null,
           "quality": "128k"
         },
@@ -8051,7 +8081,7 @@
           "tested": true,
           "ok": true,
           "networkError": false,
-          "ms": 3247,
+          "ms": 33174,
           "error": null,
           "urlHost": null,
           "quality": "128k"
@@ -8063,7 +8093,7 @@
           "tested": true,
           "ok": true,
           "networkError": false,
-          "ms": 17048,
+          "ms": 25282,
           "error": null,
           "urlHost": null,
           "quality": "128k"
@@ -8075,26 +8105,20 @@
           "tested": true,
           "ok": false,
           "networkError": false,
-          "ms": 23246,
-          "error": "取流检测超时",
+          "ms": 26607,
+          "error": "拉流网络失败：UND_ERR_CONNECT_TIMEOUT",
           "urlHost": null,
           "quality": "128k"
         }
       ],
       "stats": {
-        "ok": 5,
+        "ok": 3,
         "tested": 6,
         "total": 6
       },
-      "checkedAt": "2026-12-29T22:15:39.586Z",
-      "durationMs": 23250,
+      "checkedAt": "2026-12-30T06:43:50.249Z",
+      "durationMs": 39540,
       "history": [
-        {
-          "at": "2026-12-20T13:32:52.784Z",
-          "status": "partial",
-          "ok": 1,
-          "tested": 6
-        },
         {
           "at": "2026-12-20T15:14:09.882Z",
           "status": "partial",
@@ -8339,6 +8363,12 @@
           "at": "2026-12-29T22:15:30.319Z",
           "status": "partial",
           "ok": 5,
+          "tested": 6
+        },
+        {
+          "at": "2026-12-30T06:43:22.876Z",
+          "status": "partial",
+          "ok": 3,
           "tested": 6
         }
       ]
@@ -8368,7 +8398,7 @@
           "tested": true,
           "ok": false,
           "networkError": false,
-          "ms": 2295,
+          "ms": 4027,
           "error": "拉流失败：HTTP 410",
           "urlHost": null,
           "quality": "128k"
@@ -8378,10 +8408,10 @@
           "name": "网易云",
           "declared": true,
           "tested": true,
-          "ok": true,
-          "networkError": false,
-          "ms": 3625,
-          "error": null,
+          "ok": false,
+          "networkError": true,
+          "ms": 28699,
+          "error": "取流检测网络失败：ETIMEDOUT",
           "urlHost": null,
           "quality": "128k"
         },
@@ -8392,7 +8422,7 @@
           "tested": true,
           "ok": true,
           "networkError": false,
-          "ms": 2973,
+          "ms": 2258,
           "error": null,
           "urlHost": null,
           "quality": "128k"
@@ -8404,7 +8434,7 @@
           "tested": true,
           "ok": true,
           "networkError": false,
-          "ms": 34233,
+          "ms": 14511,
           "error": null,
           "urlHost": null,
           "quality": "128k"
@@ -8414,28 +8444,22 @@
           "name": "咪咕",
           "declared": true,
           "tested": true,
-          "ok": true,
+          "ok": false,
           "networkError": false,
-          "ms": 22296,
-          "error": null,
+          "ms": 33646,
+          "error": "取流检测失败",
           "urlHost": null,
           "quality": "128k"
         }
       ],
       "stats": {
-        "ok": 4,
+        "ok": 2,
         "tested": 5,
         "total": 5
       },
-      "checkedAt": "2026-12-29T22:18:34.629Z",
-      "durationMs": 34483,
+      "checkedAt": "2026-12-30T06:48:04.013Z",
+      "durationMs": 33854,
       "history": [
-        {
-          "at": "2026-12-20T13:32:52.784Z",
-          "status": "available",
-          "ok": 5,
-          "tested": 5
-        },
         {
           "at": "2026-12-20T15:14:09.882Z",
           "status": "available",
@@ -8681,6 +8705,12 @@
           "status": "partial",
           "ok": 4,
           "tested": 5
+        },
+        {
+          "at": "2026-12-30T06:43:22.876Z",
+          "status": "partial",
+          "ok": 2,
+          "tested": 5
         }
       ]
     },
@@ -8698,7 +8728,7 @@
       "description": "v11.11接口满编版：溯音酷我128k恢复(10-15实测Range 206可播)，kw 128k五路兜底(溯音酷我/星海后端/酷我官方/长青/念心)满编；探测歌曲池轮换(晴天/海阔天空/稻香)防单曲被风控误判；v11.10双音质分域探测/音质校验/音质优先保持",
       "homepage": null,
       "expire": null,
-      "status": "partial",
+      "status": "available",
       "initOk": true,
       "initError": null,
       "platforms": [
@@ -8707,10 +8737,10 @@
           "name": "网易云",
           "declared": true,
           "tested": true,
-          "ok": false,
+          "ok": true,
           "networkError": false,
-          "ms": 3850,
-          "error": "取流检测失败：HTTP 410",
+          "ms": 1770,
+          "error": null,
           "urlHost": null,
           "quality": "128k"
         },
@@ -8721,7 +8751,7 @@
           "tested": true,
           "ok": true,
           "networkError": false,
-          "ms": 2089,
+          "ms": 1454,
           "error": null,
           "urlHost": null,
           "quality": "128k"
@@ -8733,7 +8763,7 @@
           "tested": true,
           "ok": true,
           "networkError": false,
-          "ms": 2438,
+          "ms": 1701,
           "error": null,
           "urlHost": null,
           "quality": "128k"
@@ -8743,10 +8773,10 @@
           "name": "酷狗",
           "declared": true,
           "tested": true,
-          "ok": false,
+          "ok": true,
           "networkError": false,
-          "ms": 2304,
-          "error": "取流检测失败：HTTP 410",
+          "ms": 1452,
+          "error": null,
           "urlHost": null,
           "quality": "128k"
         },
@@ -8755,28 +8785,22 @@
           "name": "咪咕",
           "declared": true,
           "tested": true,
-          "ok": false,
+          "ok": true,
           "networkError": false,
-          "ms": 2451,
-          "error": "取流检测失败：HTTP 410",
+          "ms": 2428,
+          "error": null,
           "urlHost": null,
           "quality": "128k"
         }
       ],
       "stats": {
-        "ok": 2,
+        "ok": 5,
         "tested": 5,
         "total": 5
       },
-      "checkedAt": "2026-12-29T22:18:30.589Z",
-      "durationMs": 3856,
+      "checkedAt": "2026-12-30T06:48:02.227Z",
+      "durationMs": 2438,
       "history": [
-        {
-          "at": "2026-12-20T13:32:52.784Z",
-          "status": "available",
-          "ok": 5,
-          "tested": 5
-        },
         {
           "at": "2026-12-20T15:14:09.882Z",
           "status": "available",
@@ -9021,6 +9045,12 @@
           "at": "2026-12-29T22:15:30.319Z",
           "status": "partial",
           "ok": 2,
+          "tested": 5
+        },
+        {
+          "at": "2026-12-30T06:43:22.876Z",
+          "status": "available",
+          "ok": 5,
           "tested": 5
         }
       ]
@@ -9050,7 +9080,7 @@
           "tested": true,
           "ok": false,
           "networkError": true,
-          "ms": 10085,
+          "ms": 10431,
           "error": "取流检测网络失败：UND_ERR_CONNECT_TIMEOUT",
           "urlHost": null,
           "quality": "128k"
@@ -9062,7 +9092,7 @@
           "tested": true,
           "ok": false,
           "networkError": true,
-          "ms": 20574,
+          "ms": 20923,
           "error": "取流检测网络失败：UND_ERR_CONNECT_TIMEOUT",
           "urlHost": null,
           "quality": "128k"
@@ -9074,7 +9104,7 @@
           "tested": true,
           "ok": false,
           "networkError": true,
-          "ms": 20574,
+          "ms": 20922,
           "error": "取流检测网络失败：UND_ERR_CONNECT_TIMEOUT",
           "urlHost": null,
           "quality": "128k"
@@ -9086,7 +9116,7 @@
           "tested": true,
           "ok": false,
           "networkError": true,
-          "ms": 21573,
+          "ms": 21921,
           "error": "取流检测网络失败：UND_ERR_CONNECT_TIMEOUT",
           "urlHost": null,
           "quality": "128k"
@@ -9098,7 +9128,7 @@
           "tested": true,
           "ok": false,
           "networkError": true,
-          "ms": 21572,
+          "ms": 21921,
           "error": "取流检测网络失败：UND_ERR_CONNECT_TIMEOUT",
           "urlHost": null,
           "quality": "128k"
@@ -9110,7 +9140,7 @@
           "tested": true,
           "ok": false,
           "networkError": true,
-          "ms": 21572,
+          "ms": 21921,
           "error": "取流检测网络失败：UND_ERR_CONNECT_TIMEOUT",
           "urlHost": null,
           "quality": "128k"
@@ -9121,8 +9151,8 @@
         "tested": 6,
         "total": 6
       },
-      "checkedAt": "2026-12-29T22:18:26.186Z",
-      "durationMs": 21576,
+      "checkedAt": "2026-12-30T06:47:40.301Z",
+      "durationMs": 21926,
       "history": [
         {
           "at": "2026-12-22T12:07:33.130Z",
@@ -9294,6 +9324,12 @@
         },
         {
           "at": "2026-12-29T22:15:30.319Z",
+          "status": "network_error",
+          "ok": 0,
+          "tested": 6
+        },
+        {
+          "at": "2026-12-30T06:43:22.876Z",
           "status": "network_error",
           "ok": 0,
           "tested": 6
